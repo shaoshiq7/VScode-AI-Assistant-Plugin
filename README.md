@@ -15,10 +15,15 @@ VS Code 智能助手插件 (React + Vite)
 
 # 安装与使用
 请参考
+
 Installation and usage/安装指南.md
+
 进行安装
+
 安装
+
 Installation and usage/hello-world-react-vite-0.0.1.vsix
+
 程序并配置api后可以使用。
 
 # 技术架构与实现
