@@ -13,6 +13,9 @@ VScode智能助手插件 目前支持deepseek和豆包
 VS Code 智能助手插件 (React + Vite)
 本项目展示了如何结合 React 与 Vite 构建高性能 Webview 插件，并集成 DeepSeek 与 豆包 大模型实现流式交互。
 
+# 安装与使用
+请参考Installation and usage/安装指南.md进行安装。安装Installation and usage/hello-world-react-vite-0.0.1.vsix程序并配置api后可以使用。
+
 # 技术架构与实现
 插件采用前后端分离的设计模式，确保了 IDE 环境下的极致流畅度。
 
